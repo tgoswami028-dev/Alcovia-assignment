@@ -1,0 +1,3 @@
+{"action": "reschedule_session", "session_id": "S005", "student_id": "ST014", "old_start": "2026-12-29T16:30:00+05:30", "new_start": "2026-12-28T17:30:00+05:30", "performed_by": "P014", "at": "2026-12-21T10:00:00+05:30"}
+{"action": "escalate_to_coach", "task": {"task_id": "T-075BF609B569", "student_id": "ST009", "coach_id": "C02", "reason": "mentor_change"}, "summary": "Parent requested a mentor change.", "performed_by": "P009", "at": "2026-12-21T10:00:00+05:30"}
+{"action": "log_feedback", "feedback": {"feedback_id": "FB-C8FCFD77B72A", "student_id": "ST010"}, "text": "The last workshop was too fast.", "performed_by": "ST010", "at": "2026-12-21T10:00:00+05:30"}
